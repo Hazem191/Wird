@@ -1,0 +1,15 @@
+# build output
+build/
+*.apk
+*.idsig
+
+# signing material — never commit
+*.jks
+*.keystore
+*.p12
+keystore.properties
+
+# os / editor
+.DS_Store
+Thumbs.db
+*.swp
